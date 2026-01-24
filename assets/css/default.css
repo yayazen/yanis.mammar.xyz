@@ -1,23 +1,50 @@
 html {
-  font-size: 62.5%;
+  font-size: 12px;
 }
 
 body {
-  font-size: 1.6rem;
-  color: #000;
+  word-wrap: break-word;
+	font-family: Menlo, Monaco, Lucida Console, Liberation Mono, DejaVu Sans Mono, Bitstream Vera Sans Mono, Courier New, monospace, serif;
+	font-size: 1rem;
+	line-height: 1.5rem;
+	margin: 0
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	line-height: 1.3em
+}
+
+h1 {
+  font-size: 2.4rem;
+}
+
+h2 {
+  font-size: 1.2rem;
 }
 
 header {
+  display: flex;
+  align-items: center;
   border-bottom: 0.2rem solid #000;
 }
 
-nav {
-  text-align: right;
+header h1:before {
+  color: rgba(95, 95, 95, .78);
+	display: inline;
+  content: '#';
+}
+
+header nav {
+  margin-left: auto;
 }
 
 nav a {
-  font-size: 1.8rem;
-  font-weight: bold;
+  font-size: 1.3rem;
   color: black;
   text-decoration: none;
   text-transform: uppercase;
@@ -27,16 +54,42 @@ footer {
   margin-top: 3rem;
   padding: 1.2rem 0;
   border-top: 0.2rem solid #000;
-  font-size: 1.2rem;
+  font-size: 0.8rem;
   color: #555;
 }
 
-h1 {
-  font-size: 2.4rem;
+.about-me {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
 }
 
-h2 {
-  font-size: 2rem;
+.about-me img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.green,
+.red,
+.yellow {
+	background: #000;
+	color: #fff;
+	text-decoration: underline solid .05em;
+	text-decoration-skip-ink: none
+}
+
+.green {
+  text-decoration-color: #47eb47
+}
+
+.red {
+  text-decoration-color: #eb4747
+}
+
+.yellow {
+  text-decoration-color: #ebeb47
 }
 
 article .header {
@@ -45,15 +98,9 @@ article .header {
   color: #555;
 }
 
-.logo a {
-  font-weight: bold;
-  color: #000;
-  text-decoration: none;
-}
-
 @media (max-width: 319px) {
   body {
-    width: 90%;
+    width: 100%;
     margin: 0;
     padding: 0 5%;
   }
@@ -66,13 +113,6 @@ article .header {
   }
   footer {
     text-align: center;
-  }
-  .logo {
-    text-align: center;
-    margin: 1rem auto 3rem;
-  }
-  .logo a {
-    font-size: 2.4rem;
   }
   nav a {
     display: block;
@@ -95,13 +135,6 @@ article .header {
   }
   footer {
     text-align: center;
-  }
-  .logo {
-    text-align: center;
-    margin: 1rem auto 3rem;
-  }
-  .logo a {
-    font-size: 2.4rem;
   }
   nav a {
     display: inline;
@@ -129,13 +162,5 @@ article .header {
   }
   footer {
     text-align: right;
-  }
-  .logo {
-    margin: 0;
-    text-align: left;
-  }
-  .logo a {
-    float: left;
-    font-size: 1.8rem;
   }
 }

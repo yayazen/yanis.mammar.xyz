@@ -1,6 +1,6 @@
 ---
 title: Contact
 ---
+Mes mails sont toujours ouverts, que ce soit pour un projet ou simplement pour discuter.
 
-I live in a small hut in the mountains of Kumano Kodō on Kii Hantō and would not
-like to be contacted.
+-\> <yanis@mammar.xyz>
