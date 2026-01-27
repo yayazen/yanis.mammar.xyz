@@ -50,7 +50,6 @@
         
         installPhase = ''
           mv docs $out
-          echo "yanis.mammar.xyz" > $out/CNAME
         '';
       };
 
