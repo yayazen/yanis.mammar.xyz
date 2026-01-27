@@ -19,10 +19,19 @@ main = hakyllWith config $ do
         compile $ pandocCompiler
           >>= loadAndApplyTemplate "_layouts/default.html" defaultContext
           >>= relativizeUrls
-          
-    match "index.html" $ do
+
+    match (fromList ["resume_fr.html", "resume_en.html"]) $ do
         route  idRoute
         compile $ getResourceBody
+                >>= loadAndApplyTemplate "_layouts/resume.html" defaultContext 
+                >>= loadAndApplyTemplate "_layouts/about.html" defaultContext 
+                >>= loadAndApplyTemplate "_layouts/default.html" defaultContext 
+                >>= relativizeUrls
+
+    match (fromList ["index.html"]) $ do
+        route  idRoute
+        compile $ getResourceBody
+                >>= loadAndApplyTemplate "_layouts/about.html" defaultContext 
                 >>= loadAndApplyTemplate "_layouts/default.html" defaultContext 
                 >>= relativizeUrls
     
